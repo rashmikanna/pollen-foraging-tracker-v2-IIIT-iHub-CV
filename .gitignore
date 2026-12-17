@@ -1,0 +1,13 @@
+# data and weights stay out of git
+data/
+*.zip
+*.pt
+*.mp4
+runs/
+
+# python
+__pycache__/
+.ipynb_checkpoints/
+venv/
+env/
+.DS_Store
