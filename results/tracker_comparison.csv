@@ -1,0 +1,4 @@
+tracker,tracks,mota,idf1,num_switches,recall,precision,in_total,in_pollen,in_first_30s,in_pollen_first_30s
+bytetrack_default,11957,0.340,0.579,1702,0.953,0.618,592,84,165,23
+bytetrack_patient,5479,0.286,0.501,1926,0.963,0.597,913,100,265,30
+botsort_patient,5501,0.312,0.524,1920,0.976,0.605,880,106,253,28

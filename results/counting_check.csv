@@ -1,0 +1,4 @@
+window,what,hand_count,model_count,difference
+0-10 s,all bees crossing the line towards the entrance,20,18,-2
+20-30 s,all bees crossing the line towards the entrance,66,77,11
+0-30 s,pollen bees crossing the line towards the entrance,25,23,-2
