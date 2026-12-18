@@ -2,7 +2,10 @@
 
 This project uses computer vision to identify honey bees carrying pollen at the hive entrance. It is a continuation of my [internship prototype](https://github.com/rashmikanna/IIIT-iHub-CV-Internship) at iHub-Data, IIIT Hyderabad, which detected bees only.
 
-![Detections on a hive the model never saw in training](results/examples/unseen_hive_20230711b.jpg)
+
+
+https://github.com/user-attachments/assets/0ef7151d-bca0-4ba0-824e-7f69d8651eba
+
 *Detections on a hive the model never saw during training. Dark blue: bee. Light blue: pollen bee.*
 
 ## Why Pollen?
